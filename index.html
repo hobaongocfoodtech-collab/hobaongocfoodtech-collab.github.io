@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hồ Bảo Ngọc — Food Technology Portfolio | R&D, Packaging & AI</title>
+  <meta name="description" content="Portfolio của Hồ Bảo Ngọc (Ho Bao Ngoc) — Nghiên cứu sinh Công nghệ Thực phẩm, Chuyên viên Bao bì & R&D Thực phẩm, Ứng dụng AI & Thị giác máy tính." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Ho Bao Ngoc Home">
+        <span class="brand-mark">HBN</span>
+        <span class="brand-text">
+          <strong>Hồ Bảo Ngọc</strong>
+          <small data-i18n="nav.subtitle">Food Tech · R&amp;D · AI</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#pillars" data-section="pillars" data-i18n="nav.pillars">Chuyên môn</a>
+        <a href="#experience" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
+        <a href="#publications" data-section="publications" data-i18n="nav.publications">Công bố</a>
+        <a href="#credentials" data-section="credentials" data-i18n="nav.credentials">Học vấn &amp; Chứng chỉ</a>
+        <a href="#gallery" data-section="gallery" data-i18n="nav.gallery">Hoạt động</a>
+        <a href="#contact" data-section="contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="vi">VI</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm nav-print" id="printBtn" title="Print or Save as PDF">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+          <span data-i18n="nav.print">PDF</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-i18n="nav.cta">Liên hệ</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="eyebrow-pill">
+              <span class="pulse-dot"></span>
+              <span data-i18n="hero.badge">Nghiên cứu sinh Tiến sĩ Công nghệ Thực phẩm · IUH</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-name">Hồ Bảo Ngọc</span>
+              <span class="hero-tagline">
+                <em class="serif-accent" data-i18n="hero.taglineAccent">Công nghệ Thực phẩm</em>
+                <span data-i18n="hero.tagline2">· Bao bì R&amp;D &amp; Ứng dụng AI</span>
+              </span>
+            </h1>
+
+            <p class="hero-desc" data-i18n="hero.desc">
+              Nghiên cứu sinh Công nghệ Thực phẩm và Chuyên viên Bao bì – R&amp;D Thực phẩm với hơn 4 năm kinh nghiệm làm việc trong ngành. Định hướng nghiên cứu tập trung vào chế biến thực phẩm bền vững, vật liệu bao gói thực phẩm và ứng dụng Thị giác máy tính (YOLO) trong đánh giá chất lượng nông sản.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#publications" class="btn btn-primary">
+                <span data-i18n="hero.ctaPubs">Danh mục Công bố Khoa học</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#experience" class="btn btn-outline" data-i18n="hero.ctaExp">Kinh nghiệm Làm việc</a>
+            </div>
+
+            <div class="profile-links" aria-label="Academic and Professional Profiles">
+              <a href="https://orcid.org/0009-0007-0746-9521" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span class="chip-dot green"></span>ORCID ↗
+              </a>
+              <a href="https://scholar.google.com/citations?user=W6YKAywAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span class="chip-dot amber"></span>Google Scholar ↗
+              </a>
+              <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span class="chip-dot green"></span>ResearchGate ↗
+              </a>
+              <a href="https://www.linkedin.com/in/ngoc-bao-foodtech/" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span class="chip-dot slate"></span>LinkedIn ↗
+              </a>
+              <a href="https://github.com/hobaongocfoodtech-collab" target="_blank" rel="noopener noreferrer" class="chip-link">
+                <span class="chip-dot slate"></span>GitHub ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img src="assets/hero-speaker.jpg" alt="Hồ Bảo Ngọc báo cáo tại ICATSD 2026 (IUH, Vietnam, October 8-10, 2026)" />
+              <div class="portrait-caption">
+                <a href="https://icatsd2026.iuh.edu.vn/" target="_blank" rel="noopener noreferrer" class="mono-tag">ICATSD 2026</a>
+                <span class="caption-links">
+                  <span data-i18n="hero.photoCaptionPrefix">Báo cáo tại</span>
+                  <a href="https://icatsd2026.iuh.edu.vn/" target="_blank" rel="noopener noreferrer" class="inline-link">ICATSD2026 (IUH, 08–10/10/2026)</a>
+                  <span data-i18n="hero.photoCaptionMid">— Bài báo:</span>
+                  <a href="https://jst.iuh.edu.vn/index.php/jst-iuh/article/view/6201" target="_blank" rel="noopener noreferrer" class="inline-link">Energy-Aware Benchmarking of Lightweight YOLO Models (JST-IUH) ↗</a>
+                </span>
+              </div>
+            </div>
+            <div class="floating-card">
+              <div class="floating-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+              </div>
+              <div>
+                <div class="floating-label" data-i18n="hero.currentRoleLabel">Vị trí hiện tại</div>
+                <div class="floating-value" data-i18n="hero.currentRole">Chuyên viên Bao bì · Vietinter Foods</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive KPI Metrics Strip (click to jump to section) -->
+        <div class="kpi-strip">
+          <a href="#publications" class="kpi-card interactive-card">
+            <div class="kpi-value">07</div>
+            <div class="kpi-label" data-i18n="kpi.pubsLabel">Công bố Khoa học</div>
+            <div class="kpi-sub" data-i18n="kpi.pubsSub">3 bài tác giả chính · 4 bài tác giả tham gia (5 Tạp chí · 2 Hội nghị)</div>
+          </a>
+          <a href="#experience" class="kpi-card interactive-card">
+            <div class="kpi-value">4+</div>
+            <div class="kpi-label" data-i18n="kpi.expLabel">Năm Kinh nghiệm</div>
+            <div class="kpi-sub" data-i18n="kpi.expSub">Bao bì · R&amp;D Thực phẩm · Tư vấn kỹ thuật B2B</div>
+          </a>
+          <a href="#credentials" class="kpi-card interactive-card">
+            <div class="kpi-value">3.46<span class="kpi-unit">/4.0</span></div>
+            <div class="kpi-label" data-i18n="kpi.gpaLabel">GPA Thạc sĩ (Loại Giỏi)</div>
+            <div class="kpi-sub" data-i18n="kpi.gpaSub">8.20/10 · Học bổng NCKH Thạc sĩ IUH</div>
+          </a>
+          <a href="#credentials" class="kpi-card interactive-card">
+            <div class="kpi-value">08+</div>
+            <div class="kpi-label" data-i18n="kpi.certLabel">Chứng chỉ &amp; Đào tạo</div>
+            <div class="kpi-sub" data-i18n="kpi.certSub">Coursera (UIUC, UPenn) · Google &amp; Gemini · Sư phạm</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Core Pillars Section -->
+    <section class="section" id="pillars">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="pillars.kicker">01 · LĨNH VỰC CHUYÊN MÔN</span>
+          <h2 class="section-title" data-i18n="pillars.title">Các nhóm chuyên môn chính</h2>
+          <p class="section-lead" data-i18n="pillars.lead">Ba hướng công việc và nghiên cứu chính trong lĩnh vực Công nghệ Thực phẩm và ứng dụng công nghệ số.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon emerald">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+            </div>
+            <span class="pillar-tag" data-i18n="pillars.p1Tag">CÔNG NGHIỆP</span>
+            <h3 data-i18n="pillars.p1Title">Bao bì &amp; R&amp;D Thực phẩm</h3>
+            <p data-i18n="pillars.p1Desc">Phát triển sản phẩm thực phẩm và quản lý thông số kỹ thuật bao bì từ quy mô phòng thí nghiệm đến sản xuất.</p>
+            <ul class="pillar-list">
+              <li data-i18n="pillars.p1i1">Nghiên cứu công thức &amp; cấu trúc sản phẩm</li>
+              <li data-i18n="pillars.p1i2">Kỹ thuật bao bì &amp; quản lý vật tư (BOM)</li>
+              <li data-i18n="pillars.p1i3">Thử nghiệm dây chuyền &amp; chuẩn hóa SOP</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card featured">
+            <div class="pillar-icon amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <span class="pillar-tag" data-i18n="pillars.p2Tag">NGHIÊN CỨU</span>
+            <h3 data-i18n="pillars.p2Title">Khoa học Thực phẩm Bền vững</h3>
+            <p data-i18n="pillars.p2Desc">Nghiên cứu ứng dụng nguyên liệu tự nhiên, tận dụng phụ phẩm nông nghiệp và công nghệ bảo quản thực phẩm.</p>
+            <ul class="pillar-list">
+              <li data-i18n="pillars.p2i1">Phụ phẩm nông nghiệp &amp; thực phẩm thực vật</li>
+              <li data-i18n="pillars.p2i2">Phát triển các dòng sản phẩm tự nhiên không sử dụng phụ gia</li>
+              <li data-i18n="pillars.p2i3">Phân tích cấu trúc, cảm quan &amp; thống kê</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon forest">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+            </div>
+            <span class="pillar-tag" data-i18n="pillars.p3Tag">CÔNG NGHỆ SỐ</span>
+            <h3 data-i18n="pillars.p3Title">AI &amp; Thị giác Máy tính</h3>
+            <p data-i18n="pillars.p3Desc">Ứng dụng học máy và thị giác máy tính trong đánh giá chất lượng nông sản và phân tích dữ liệu thực nghiệm.</p>
+            <ul class="pillar-list">
+              <li data-i18n="pillars.p3i1">Thị giác máy tính &amp; phân loại chất lượng</li>
+              <li data-i18n="pillars.p3i2">Phân tích dữ liệu &amp; học máy</li>
+              <li data-i18n="pillars.p3i3">Ứng dụng AI trong giảng dạy &amp; nghiên cứu</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Journey Section (Interactive Domain Filter) -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-kicker" data-i18n="exp.kicker">02 · KINH NGHIỆM LÀM VIỆC</span>
+            <h2 class="section-title" data-i18n="exp.title">Quá trình công tác trong ngành Thực phẩm</h2>
+            <p class="section-lead" data-i18n="exp.lead">Kinh nghiệm thực tế qua các vị trí R&amp;D sản phẩm, kỹ thuật bao bì, phân tích phòng thí nghiệm và tư vấn kỹ thuật nguyên liệu B2B.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter experience">
+            <button type="button" class="exp-filter-btn active" data-exp-filter="all" data-i18n="exp.fAll">Tất cả (6)</button>
+            <button type="button" class="exp-filter-btn" data-exp-filter="rd-pack" data-i18n="exp.fRdPack">Bao bì &amp; R&amp;D (4)</button>
+            <button type="button" class="exp-filter-btn" data-exp-filter="b2b" data-i18n="exp.fB2b">Tư vấn B2B (1)</button>
+            <button type="button" class="exp-filter-btn" data-exp-filter="lab" data-i18n="exp.fLab">Phân tích ISO/TCVN (1)</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="timelineList">
+          <article class="timeline-item current" data-domain="rd-pack">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">05/2026 – <span data-i18n="exp.present">Hiện tại</span></span>
+              <span class="timeline-badge current-badge" data-i18n="exp.currentBadge">Hiện tại</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e1Role">Chuyên viên Bao bì (Packaging Specialist)</h3>
+                  <div class="timeline-org">Vietinter Foods · TP. Hồ Chí Minh</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagPackaging">Bao bì Thực phẩm</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e1b1">Thiết kế và kiểm soát thông số kỹ thuật bao bì mềm &amp; cứng (màng PVDC, thermoforming, tiệt trùng retort, thùng carton, ...).</li>
+                <li data-i18n="exp.e1b2">Xử lý sự cố kỹ thuật trên dây chuyền (tách lớp màng, lỗi tạo hình), phối hợp thử nghiệm dây chuyền (line trial) và phê duyệt tiêu chuẩn bao bì.</li>
+                <li data-i18n="exp.e1b3">Quản lý định mức nguyên vật liệu bao bì (BOM) và tối ưu chi phí vật tư đóng gói.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-domain="rd-pack">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">08/2025 – 04/2026</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e2Role">Chuyên viên R&amp;D (R&amp;D Specialist)</h3>
+                  <div class="timeline-org">Vietinter Foods · TP. Hồ Chí Minh</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagRD">R&amp;D Sản phẩm</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e2b1">Tiếp nhận brief kinh doanh và nghiên cứu dòng sản phẩm xúc xích/lạp xưởng đáp ứng tiêu chí cảm quan và giá thành mục tiêu.</li>
+                <li data-i18n="exp.e2b2">Ứng dụng hệ nhũ tương thịt kết hợp protein chức năng, phosphate và tinh bột biến tính để ổn định cấu trúc sản phẩm.</li>
+                <li data-i18n="exp.e2b3">Chuyển giao quy trình từ quy mô phòng thí nghiệm (Lab-scale) sang sản xuất đại trà.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-domain="b2b">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">09/2024 – 05/2025</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e3Role">Nhân viên Kinh doanh (Tư vấn Kỹ thuật B2B)</h3>
+                  <div class="timeline-org" data-i18n="exp.e3Org">Công ty TNHH TM Minh Thái Lộc · TP. Hồ Chí Minh</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagB2B">Tư vấn Kỹ thuật B2B</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e3b1">Phân tích nhu cầu thị trường và phát triển khách hàng doanh nghiệp (B2B) cho các nhóm nguyên liệu thực phẩm.</li>
+                <li data-i18n="exp.e3b2">Tư vấn công năng nguyên liệu, đề xuất giải pháp kỹ thuật hỗ trợ quy trình và chất lượng sản phẩm cho khách hàng.</li>
+                <li data-i18n="exp.e3b3">Đàm phán hợp đồng thương mại, xây dựng chính sách giá và hỗ trợ kỹ thuật sau bán hàng (CRM).</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-domain="lab">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">03/2024 – 08/2024</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e4Role">Nhân viên Kỹ thuật</h3>
+                  <div class="timeline-org" data-i18n="exp.e4Org">Trung tâm Phân tích Môi trường CAE</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagEnv">ISO / TCVN</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e4b1">Thực hiện quy trình lấy mẫu hiện trường theo tiêu chuẩn ISO/TCVN, đảm bảo tính đại diện của dữ liệu phân tích.</li>
+                <li data-i18n="exp.e4b2">Phân tích chỉ tiêu hóa – lý tại phòng thí nghiệm và xử lý số liệu đánh giá kỹ thuật tại nhà máy.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-domain="rd-pack">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">01/2022 – 02/2023</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e5Role">Nhân viên R&amp;D</h3>
+                  <div class="timeline-org" data-i18n="exp.e5Org">Công ty Thực phẩm Huy Tuấn</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagRD">R&amp;D Sản phẩm</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e5b1">Phát triển các dòng thịt chế biến (thịt viên, chả) từ nguyên liệu đông lạnh nhập khẩu (Mỹ, Ấn Độ, Hàn Quốc), đánh giá cấu trúc protein sau cấp/rã đông.</li>
+                <li data-i18n="exp.e5b2">Xây dựng quy trình sản xuất chuẩn (SOP) cho sản phẩm mới và phối hợp giám sát tuân thủ quy trình công nghệ.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item" data-domain="rd-pack">
+            <div class="timeline-dot"></div>
+            <div class="timeline-meta">
+              <span class="timeline-date">08/2021 – 12/2021</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 data-i18n="exp.e6Role">Nhân viên R&amp;D</h3>
+                  <div class="timeline-org">Kido's Bakery (KIDO Group)</div>
+                </div>
+                <span class="domain-pill" data-i18n="exp.tagBakery">Bakery R&amp;D</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li data-i18n="exp.e6b1">Tạo mẫu và thử nghiệm bánh tươi, bánh trung thu; kiểm soát thông số kỹ thuật trong quá trình nướng.</li>
+                <li data-i18n="exp.e6b2">Giám sát thông số dây chuyền (In-process Control) nhằm hạn chế sai lệch kỹ thuật và cập nhật tài liệu tiêu chuẩn chất lượng.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Section (Search + Filter + Categorized + Cite Modal + Direct Links) -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header">
+            <span class="section-kicker" data-i18n="pubs.kicker">03 · CÔNG BỐ KHOA HỌC</span>
+            <h2 class="section-title" data-i18n="pubs.title">Danh mục Công bố Khoa học</h2>
+            <p class="section-lead" data-i18n="pubs.lead">Tổng cộng 7 bài (3 bài tác giả chính, 4 bài tác giả tham gia), gồm 5 bài báo Tạp chí và 2 bài Kỷ yếu Hội nghị.</p>
+          </div>
+          <div class="pub-controls">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="search" id="pubSearch" placeholder="Tìm theo từ khóa, năm, tạp chí..." data-i18n-placeholder="pubs.searchPlaceholder" aria-label="Search publications" />
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter publications">
+              <button type="button" class="filter-btn active" data-filter="all" data-i18n="pubs.fAll">Tất cả (7)</button>
+              <button type="button" class="filter-btn" data-filter="journal" data-i18n="pubs.fJournal">Tạp chí (5)</button>
+              <button type="button" class="filter-btn" data-filter="conference" data-i18n="pubs.fConf">Hội nghị (2)</button>
+              <button type="button" class="filter-btn" data-filter="first" data-i18n="pubs.fFirst">Tác giả chính (3)</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="pub-empty hidden" id="pubEmpty" data-i18n="pubs.empty">Không tìm thấy bài báo phù hợp với từ khóa hiện tại.</p>
+
+        <!-- Group A: Journal Articles -->
+        <div class="pub-group" data-group="journal">
+          <div class="pub-group-header">
+            <span class="pub-group-pill journal" data-i18n="pubs.gJournalPill">TẠP CHÍ KHOA HỌC</span>
+            <h3 data-i18n="pubs.gJournalTitle">Bài báo Tạp chí có phản biện (Peer-Reviewed Journal Articles)</h3>
+          </div>
+
+          <div class="pubs-grid">
+            <!-- Journal 1 -->
+            <article class="pub-card highlight" data-type="journal" data-first="true" data-pub-id="jst2026">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2026</span>
+                  <span class="type-badge journal" data-i18n="pubs.bJournal">Tạp chí</span>
+                  <span class="topic-badge ai">Green AI · YOLO</span>
+                </div>
+                <span class="role-pill primary" data-i18n="pubs.rFirstCorr">Tác giả chính &amp; Liên hệ</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://jst.iuh.edu.vn/index.php/jst-iuh/article/view/6201" target="_blank" rel="noopener noreferrer">Energy-Aware Benchmarking of Lightweight YOLO Models for Sustainable Banana Quality Grading</a>
+              </h3>
+              <p class="pub-authors"><strong>Ho, N. B.*</strong>, &amp; Nguyen, N. T. M.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">IUH Journal of Science and Technology (2026) · <a href="https://icatsd2026.iuh.edu.vn/" target="_blank" rel="noopener noreferrer" class="inline-link">ICATSD 2026</a></span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="jst2026" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://jst.iuh.edu.vn/index.php/jst-iuh/article/view/6201" target="_blank" rel="noopener noreferrer" class="doi-link">JST-IUH #6201 ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Journal 2 -->
+            <article class="pub-card" data-type="journal" data-first="false" data-pub-id="jfmc2026">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2026</span>
+                  <span class="type-badge journal" data-i18n="pubs.bJournal">Tạp chí</span>
+                  <span class="topic-badge">Plant-Based · HMMA</span>
+                </div>
+                <span class="role-pill" data-i18n="pubs.rCo">Tác giả tham gia</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1007/s11694-026-04231-y" target="_blank" rel="noopener noreferrer">Enhancing structural and sensory properties of HMMA using Thai jackfruit fiber: A sustainable by-product application</a>
+              </h3>
+              <p class="pub-authors">Dang, T. T., Ca, T. K., <strong>Ho, B. N.</strong>, Pham, L. D. P., Vo, V. T., &amp; Nguyen, T. M. N.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">Journal of Food Measurement and Characterization (Springer Nature)</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="jfmc2026" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://doi.org/10.1007/s11694-026-04231-y" target="_blank" rel="noopener noreferrer" class="doi-link">DOI ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Journal 3 -->
+            <article class="pub-card highlight" data-type="journal" data-first="true" data-pub-id="tjnpr2025">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2025</span>
+                  <span class="type-badge journal" data-i18n="pubs.bJournal">Tạp chí</span>
+                  <span class="topic-badge">Clean-Label · Alginate</span>
+                </div>
+                <span class="role-pill primary" data-i18n="pubs.rFirst">Tác giả chính</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer">Effect of Calcium Lactate Concentration on Biological Activity and Structural Properties of Alginate Gel Capsules Containing Pineapple Juice</a>
+              </h3>
+              <p class="pub-authors"><strong>Ho, B. N.</strong>, Vo, V. T., Ho, T. H., &amp; Nguyen, T. M. N.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">Tropical Journal of Natural Product Research, Vol. 9(4), pp. 1882–1888</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="tjnpr2025" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer" class="doi-link">ResearchGate ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Journal 4 -->
+            <article class="pub-card" data-type="journal" data-first="false" data-pub-id="cet2025tofu">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2025</span>
+                  <span class="type-badge journal" data-i18n="pubs.bJournal">Tạp chí</span>
+                  <span class="topic-badge">Low-Carbon · Tofu</span>
+                </div>
+                <span class="role-pill" data-i18n="pubs.rCo">Tác giả tham gia</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.3303/CET25122010" target="_blank" rel="noopener noreferrer">Sustainable Tofu Production Using Lime Juice and Tamarind Extract: Natural, Low-Carbon Alternatives to Synthetic Coagulant</a>
+              </h3>
+              <p class="pub-authors">Vo Van, T., <strong>Ho Bao, N.</strong>, Tran Nguyen Ngoc, B., Ngo Thanh Truc, M., Luu Minh, P., &amp; Nguyen Thi Minh, N.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">Chemical Engineering Transactions, Vol. 122, pp. 55–60</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="cet2025tofu" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://doi.org/10.3303/CET25122010" target="_blank" rel="noopener noreferrer" class="doi-link">DOI ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Journal 5 -->
+            <article class="pub-card" data-type="journal" data-first="false" data-pub-id="cet2025juice">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2025</span>
+                  <span class="type-badge journal" data-i18n="pubs.bJournal">Tạp chí</span>
+                  <span class="topic-badge">Non-Thermal · Juice</span>
+                </div>
+                <span class="role-pill" data-i18n="pubs.rCo">Tác giả tham gia</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.3303/CET25118069" target="_blank" rel="noopener noreferrer">Effect of Thermal and Non-Thermal Treatments on Bell Pepper–Pineapple Juice during Cold Storage</a>
+              </h3>
+              <p class="pub-authors">Le Hoai, N., <strong>Ho Bao, N.</strong>, Nguyen Thi, N., Vo Van, T., &amp; Nguyen Thi Minh, N.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">Chemical Engineering Transactions, Vol. 118, pp. 409–414</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="cet2025juice" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://doi.org/10.3303/CET25118069" target="_blank" rel="noopener noreferrer" class="doi-link">DOI ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group B: Conference Proceedings -->
+        <div class="pub-group" data-group="conference">
+          <div class="pub-group-header">
+            <span class="pub-group-pill conf" data-i18n="pubs.gConfPill">HỘI NGHỊ KHOA HỌC</span>
+            <h3 data-i18n="pubs.gConfTitle">Bài báo Kỷ yếu Hội nghị (Conference Proceedings)</h3>
+          </div>
+
+          <div class="pubs-grid">
+            <!-- Conf 1 -->
+            <article class="pub-card" data-type="conference" data-first="false" data-pub-id="ysc2025">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2025</span>
+                  <span class="type-badge conf" data-i18n="pubs.bConf">Hội nghị</span>
+                  <span class="topic-badge">Nutrition &amp; Health</span>
+                </div>
+                <span class="role-pill" data-i18n="pubs.rCo">Tác giả tham gia</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://scholar.google.com/citations?user=W6YKAywAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Mối liên hệ của giai đoạn mãn kinh đến mức độ căng thẳng và chất lượng cuộc sống của phụ nữ từ 45 đến 65 tuổi tại Thành phố Hồ Chí Minh</a>
+              </h3>
+              <p class="pub-authors">Phạm, C. T. D., Hồ, D. X. D., Nguyễn, N. L., <strong>Hồ, B. N.</strong>, Võ, V. T., &amp; Nguyễn, T. M. N.</p>
+              <div class="pub-footer">
+                <span class="pub-venue" data-i18n="pubs.vYsc7">Kỷ yếu Hội nghị Khoa học Trẻ lần 7 (YSC7), tr. 407, Trường ĐH Công nghiệp TP.HCM</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="ysc2025" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://scholar.google.com/citations?user=W6YKAywAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="doi-link">Scholar ↗</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Conf 2 -->
+            <article class="pub-card highlight" data-type="conference" data-first="true" data-pub-id="wvrp2024">
+              <div class="pub-top">
+                <div class="pub-badges">
+                  <span class="year-badge">2024</span>
+                  <span class="type-badge conf" data-i18n="pubs.bConf">Hội nghị</span>
+                  <span class="topic-badge">Encapsulation · Polyphenol</span>
+                </div>
+                <span class="role-pill primary" data-i18n="pubs.rFirst">Tác giả chính</span>
+              </div>
+              <h3 class="pub-title">
+                <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer">Effect of Calcium Ion Concentration on the Total Polyphenol Content in Alginate Gel Capsules Containing Pineapple Juice</a>
+              </h3>
+              <p class="pub-authors"><strong>Ho, N. B.</strong>, Vo Van, T., &amp; Nguyen, N. T. M.</p>
+              <div class="pub-footer">
+                <span class="pub-venue">Proceedings of WVRP2024, AGH University of Krakow, Poland, p. 63</span>
+                <div class="pub-actions">
+                  <button type="button" class="cite-btn" data-cite="wvrp2024" data-i18n="pubs.cite">Trích dẫn</button>
+                  <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer" class="doi-link">ResearchGate ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Awards, Certifications & Skills -->
+    <section class="section section-tinted" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="cred.kicker">04 · HỌC VẤN, GIẢI THƯỞNG &amp; KỸ NĂNG</span>
+          <h2 class="section-title" data-i18n="cred.title">Học vấn, Chứng chỉ &amp; Kỹ năng Chuyên môn</h2>
+        </div>
+
+        <div class="cred-grid">
+          <!-- Left Column: Education & Awards -->
+          <div class="cred-col">
+            <div class="panel-card">
+              <h3 class="panel-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <span data-i18n="cred.eduTitle">Học vấn (Education)</span>
+              </h3>
+
+              <div class="edu-list">
+                <div class="edu-item">
+                  <div class="edu-period">2026 – <span data-i18n="exp.present">Hiện tại</span></div>
+                  <h4 data-i18n="cred.phdTitle">Nghiên cứu sinh Tiến sĩ ngành Công nghệ Thực phẩm</h4>
+                  <div class="edu-school" data-i18n="cred.iuh">Trường Đại học Công nghiệp TP.HCM (IUH) · Viện CN Sinh học &amp; Thực phẩm</div>
+                  <p data-i18n="cred.phdDesc">Hướng nghiên cứu: Chế biến thực phẩm bền vững, cấu trúc gel thực phẩm nhãn sạch và đánh giá chất lượng không phá hủy bằng Computer Vision &amp; Deep Learning.</p>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-period">06/2022 – 11/2025</div>
+                  <h4 data-i18n="cred.mscTitle">Thạc sĩ Công nghệ Thực phẩm (Định hướng Ứng dụng)</h4>
+                  <div class="edu-school" data-i18n="cred.iuhShort">Trường Đại học Công nghiệp TP.HCM (IUH)</div>
+                  <div class="edu-meta-pill" data-i18n="cred.mscGpa">Loại Giỏi · GPA 8.20/10 (3.46/4.0) · 60 tín chỉ</div>
+                  <p data-i18n="cred.mscThesis">Luận văn: Ảnh hưởng của nồng độ calcium lactate đến hoạt tính sinh học và tính chất cấu trúc của viên gel alginate chứa dịch nước ép dứa.</p>
+                </div>
+
+                <div class="edu-item">
+                  <div class="edu-period">09/2017 – 04/2022</div>
+                  <h4 data-i18n="cred.bengTitle">Kỹ sư Công nghệ Thực phẩm</h4>
+                  <div class="edu-school" data-i18n="cred.iuhShort">Trường Đại học Công nghiệp TP.HCM (IUH)</div>
+                  <div class="edu-meta-pill" data-i18n="cred.bengGrade">Xếp loại: Khá (Good)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="panel-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                <span data-i18n="cred.awardsTitle">Giải thưởng &amp; Học bổng</span>
+              </h3>
+
+              <ul class="award-list">
+                <li>
+                  <span class="award-year">10/2026</span>
+                  <div>
+                    <strong data-i18n="cred.a1Title">Báo cáo viên tại ICATSD 2026 (IUH, 08–10/10/2026)</strong>
+                    <p data-i18n="cred.a1Desc">Trình bày đề tài Energy-Aware Benchmarking of Lightweight YOLO Models for Sustainable Banana Quality Grading (Số: ICATSD2026-A-0488).</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="award-year">2025</span>
+                  <div>
+                    <strong data-i18n="cred.a2Title">Học bổng NCKH Thạc sĩ — IUH</strong>
+                    <p data-i18n="cred.a2Desc">Học viên có thành tích nghiên cứu khoa học (QĐ số 1455/QĐ-ĐHCN).</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="award-year">11/2024</span>
+                  <div>
+                    <strong data-i18n="cred.a3Title">Hội thảo Khoa học Quốc tế WVRP 2024 (Ba Lan)</strong>
+                    <p data-i18n="cred.a3Desc">Certificate of Participation — AGH University of Krakow &amp; VASTP, Poland.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="award-year">08/2024</span>
+                  <div>
+                    <strong data-i18n="cred.a4Title">Giải thưởng 2024 Global Creative Idea Contest</strong>
+                    <p data-i18n="cred.a4Desc">Hoàn thành Global Capstone Design Project — Chương trình LINC 3.0 / IUH.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right Column: Certifications & Interactive Skills -->
+          <div class="cred-col">
+            <div class="panel-card">
+              <h3 class="panel-heading">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                <span data-i18n="cred.certTitle">Chứng chỉ Chuyên môn &amp; Đào tạo</span>
+              </h3>
+
+              <div class="cert-group">
+                <h4 class="cert-group-label" data-i18n="cred.cGroup1">Công nghệ Thực phẩm &amp; Nông nghiệp</h4>
+                <ul class="cert-list">
+                  <li>
+                    <strong>Global Postharvest Loss Prevention</strong>
+                    <span>University of Illinois Urbana-Champaign (Coursera) · 01/2026</span>
+                  </li>
+                  <li>
+                    <strong>Feeding the World</strong>
+                    <span>University of Pennsylvania (Coursera) · 06/2023</span>
+                  </li>
+                  <li>
+                    <strong>Sustainable Food Production Through Livestock Health Management</strong>
+                    <span>University of Illinois Urbana-Champaign (Coursera) · 06/2023</span>
+                  </li>
+                  <li>
+                    <strong>ISO 22000 &amp; HACCP 2020 (FSMS Awareness)</strong>
+                    <span>Du &amp; Law Academy · 11/2021</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="cert-group">
+                <h4 class="cert-group-label" data-i18n="cred.cGroup2">Sư phạm, Công nghệ Giáo dục &amp; Ngoại ngữ</h4>
+                <ul class="cert-list">
+                  <li>
+                    <strong>Google Certified Educator · Gemini Certified Educator &amp; Faculty</strong>
+                    <span>Google for Education · 12/2025 – 12/2028</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="cred.cPedagogy">Chứng chỉ Nghiệp vụ Sư phạm Cao đẳng, Trung cấp (Loại Giỏi)</strong>
+                    <span>ITD · 12/2025</span>
+                  </li>
+                  <li>
+                    <strong data-i18n="cred.cVstep">Chứng chỉ Tiếng Anh VSTEP Bậc 4 (B2 — 6.5/10, Viết 7.5)</strong>
+                    <span>IUH · 09/2024</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-head-row">
+                <h3 class="panel-heading">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                  <span data-i18n="cred.skillsTitle">Kỹ năng Chuyên môn</span>
+                </h3>
+                <div class="skill-tabs" role="tablist" aria-label="Filter skills">
+                  <button type="button" class="skill-tab active" data-skill-tab="all" data-i18n="cred.stAll">Tất cả</button>
+                  <button type="button" class="skill-tab" data-skill-tab="food" data-i18n="cred.stFood">Food Tech</button>
+                  <button type="button" class="skill-tab" data-skill-tab="ai" data-i18n="cred.stAi">AI</button>
+                  <button type="button" class="skill-tab" data-skill-tab="research" data-i18n="cred.stRes">Nghiên cứu</button>
+                </div>
+              </div>
+
+              <div class="skill-block" data-skill-group="food">
+                <h4 data-i18n="cred.s1">Công nghệ Thực phẩm, R&amp;D &amp; Bao bì</h4>
+                <div class="skill-tags">
+                  <span>Food Formulation</span>
+                  <span>Meat Emulsion</span>
+                  <span>Plant-Based HMMA</span>
+                  <span>PVDC &amp; Retort Packaging</span>
+                  <span>Thermoforming</span>
+                  <span>BOM Management</span>
+                  <span>TPA / SEM / RATA</span>
+                  <span>ISO 22000 &amp; HACCP</span>
+                  <span>SOP</span>
+                  <span>ISO/TCVN Sampling</span>
+                  <span>B2B Technical Sales</span>
+                </div>
+              </div>
+
+              <div class="skill-block" data-skill-group="ai">
+                <h4 data-i18n="cred.s2">Lập trình, AI &amp; Khoa học Dữ liệu</h4>
+                <div class="skill-tags ai">
+                  <span>Python</span>
+                  <span>PyTorch</span>
+                  <span>OpenCV</span>
+                  <span>Ultralytics YOLO</span>
+                  <span>Scikit-learn</span>
+                  <span>Pandas</span>
+                  <span>SHAP</span>
+                  <span>MLflow</span>
+                  <span>DVC</span>
+                  <span>Flask</span>
+                  <span>Git &amp; GitHub</span>
+                </div>
+              </div>
+
+              <div class="skill-block" data-skill-group="research">
+                <h4 data-i18n="cred.s3">Công cụ Nghiên cứu &amp; Thống kê</h4>
+                <div class="skill-tags research">
+                  <span>Experimental Design (DoE)</span>
+                  <span>Multivariate PCA</span>
+                  <span>Zotero</span>
+                  <span>EndNote</span>
+                  <span>Rayyan</span>
+                  <span>Office 365</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Milestones Gallery (with Prev/Next Lightbox) -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="gal.kicker">05 · HÌNH ẢNH HOẠT ĐỘNG</span>
+          <h2 class="section-title" data-i18n="gal.title">Hội nghị, Bảo vệ Đề cương &amp; Lễ Tốt nghiệp</h2>
+          <p class="section-lead" data-i18n="gal.lead">Nhấn vào từng ảnh để xem phóng to và duyệt bằng phím mũi tên.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card" tabindex="0" data-index="0" data-full="assets/masters-graduation.jpg">
+            <div class="gallery-img-wrap">
+              <img src="assets/masters-graduation.jpg" alt="Lễ trao bằng Thạc sĩ Công nghệ Thực phẩm IUH 2025" loading="eager" />
+            </div>
+            <figcaption>
+              <span class="mono-tag">11/2025 · IUH</span>
+              <strong data-i18n="gal.g1Title">Tốt nghiệp Thạc sĩ Công nghệ Thực phẩm (Loại Giỏi)</strong>
+              <span data-i18n="gal.g1Desc">GPA 8.20/10 (3.46/4.0), Trường Đại học Công nghiệp TP.HCM.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-index="1" data-full="assets/phd-defense.jpg">
+            <div class="gallery-img-wrap">
+              <img src="assets/phd-defense.jpg" alt="Trình bày Đề cương Nghiên cứu sinh Tiến sĩ IUH 2026" loading="eager" />
+            </div>
+            <figcaption>
+              <span class="mono-tag">05/2026 · IUH</span>
+              <strong data-i18n="gal.g2Title">Trình bày Đề cương Nghiên cứu sinh Tiến sĩ</strong>
+              <span data-i18n="gal.g2Desc">Định hướng kết hợp Công nghệ Thực phẩm và Trí tuệ Nhân tạo.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card" tabindex="0" data-index="2" data-full="assets/phd-committee.jpg">
+            <div class="gallery-img-wrap">
+              <img src="assets/phd-committee.jpg" alt="Hội đồng Tuyển sinh Đào tạo Trình độ Tiến sĩ 2026" loading="eager" />
+            </div>
+            <figcaption>
+              <span class="mono-tag">05/2026 · PhD Admission</span>
+              <strong data-i18n="gal.g3Title">Hội đồng Tuyển sinh Trình độ Tiến sĩ 2026</strong>
+              <span data-i18n="gal.g3Desc">Viện Công nghệ Sinh học &amp; Thực phẩm, Trường ĐH Công nghiệp TP.HCM.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card portrait-tall" tabindex="0" data-index="3" data-full="assets/icatsd-2026-banner.jpg">
+            <div class="gallery-img-wrap">
+              <img src="assets/icatsd-2026-banner.jpg" alt="Chương trình Báo cáo Hội nghị Quốc tế ICATSD 2026" loading="eager" />
+            </div>
+            <figcaption>
+              <span class="mono-tag">10/2026 · ICATSD2026</span>
+              <strong data-i18n="gal.g4Title">Lịch báo cáo Hội nghị Quốc tế ICATSD 2026</strong>
+              <span data-i18n="gal.g4Desc">Phiên Oral Presentation (08–10/10/2026): Energy-Aware Benchmarking of Lightweight YOLO Models.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Verified Profiles + Interactive Mailto Composer) -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div class="contact-info">
+            <span class="section-kicker light" data-i18n="contact.kicker">06 · LIÊN HỆ</span>
+            <h2 data-i18n="contact.title">Thông tin Liên hệ &amp; Trao đổi Công việc</h2>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-label" data-i18n="contact.emailPersonal">Email cá nhân</span>
+                <div class="contact-value-row">
+                  <a href="mailto:hobaongoc.foodtech@gmail.com">hobaongoc.foodtech@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="hobaongoc.foodtech@gmail.com" data-i18n="contact.copy">Sao chép</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label" data-i18n="contact.emailAcademic">Email nghiên cứu sinh</span>
+                <div class="contact-value-row">
+                  <a href="mailto:ngochb26091@pgr.iuh.edu.vn">ngochb26091@pgr.iuh.edu.vn</a>
+                  <button type="button" class="copy-btn" data-copy="ngochb26091@pgr.iuh.edu.vn" data-i18n="contact.copy">Sao chép</button>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label" data-i18n="contact.location">Địa điểm</span>
+                <span data-i18n="contact.locationVal">Thủ Đức, TP. Hồ Chí Minh, Việt Nam</span>
+              </div>
+            </div>
+
+            <!-- Interactive Quick Email Form -->
+            <form class="quick-mail-form" id="quickMailForm">
+              <div class="form-row">
+                <select id="mailTopic" aria-label="Topic">
+                  <option value="research" data-i18n="contact.tResearch">Hợp tác Nghiên cứu (gửi Email IUH)</option>
+                  <option value="industry" data-i18n="contact.tIndustry">R&amp;D &amp; Bao bì Thực phẩm (gửi Email cá nhân)</option>
+                  <option value="teaching" data-i18n="contact.tTeaching">Giảng dạy &amp; Hội thảo</option>
+                </select>
+                <input type="text" id="mailSender" placeholder="Tên của bạn / Đơn vị..." data-i18n-placeholder="contact.senderPh" required />
+              </div>
+              <textarea id="mailBody" rows="2" placeholder="Nội dung trao đổi ngắn gọn..." data-i18n-placeholder="contact.bodyPh" required></textarea>
+              <button type="submit" class="btn-amber" data-i18n="contact.sendBtn">Mở Email để Gửi ↗</button>
+            </form>
+          </div>
+
+          <div class="contact-profiles-box">
+            <h3 data-i18n="contact.profilesTitle">Hồ sơ Học thuật &amp; Nghề nghiệp</h3>
+            <div class="social-stack">
+              <a href="https://orcid.org/0009-0007-0746-9521" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div>
+                  <strong>ORCID</strong>
+                  <span>orcid.org/0009-0007-0746-9521</span>
+                </div>
+                <span>↗</span>
+              </a>
+              <a href="https://scholar.google.com/citations?user=W6YKAywAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div>
+                  <strong>Google Scholar</strong>
+                  <span data-i18n="contact.scholarSub">Danh mục trích dẫn &amp; 7 bài báo</span>
+                </div>
+                <span>↗</span>
+              </a>
+              <a href="https://www.researchgate.net/profile/Ho-Bao-Ngoc-2" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div>
+                  <strong>ResearchGate</strong>
+                  <span>researchgate.net/profile/Ho-Bao-Ngoc-2</span>
+                </div>
+                <span>↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/ngoc-bao-foodtech/" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/ngoc-bao-foodtech</span>
+                </div>
+                <span>↗</span>
+              </a>
+              <a href="https://github.com/hobaongocfoodtech-collab" target="_blank" rel="noopener noreferrer" class="social-card">
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/hobaongocfoodtech-collab</span>
+                </div>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hồ Bảo Ngọc (Ho Bao Ngoc) · <span data-i18n="footer.note">Food Technology, Packaging R&amp;D &amp; AI Portfolio</span></p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button type="button" class="fab-top" id="fabTop" aria-label="Back to top">↑</button>
+
+  <!-- Citation Modal -->
+  <div class="modal-backdrop" id="citeModal" aria-hidden="true" role="dialog" aria-labelledby="citeModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="citeModalTitle" data-i18n="cite.title">Trích dẫn Bài báo (Citation)</h3>
+        <button type="button" class="modal-close" id="citeClose" aria-label="Close">×</button>
+      </div>
+      <div class="cite-tabs" role="tablist">
+        <button type="button" class="cite-tab active" data-cite-fmt="apa">APA 7th</button>
+        <button type="button" class="cite-tab" data-cite-fmt="bibtex">BibTeX</button>
+      </div>
+      <pre class="cite-code" id="citeCode"></pre>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="citeCopyBtn" data-i18n="cite.copy">Sao chép trích dẫn</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="citeOpenLink" data-i18n="cite.open">Mở liên kết bài báo ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Enhanced Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+    <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-meta">
+        <span class="lightbox-counter" id="lightboxCounter">1 / 4</span>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+    <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Next image">›</button>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
