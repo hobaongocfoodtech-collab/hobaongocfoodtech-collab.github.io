@@ -417,7 +417,8 @@ const citations = {
   }
 };
 
-let currentLang = localStorage.getItem('hbn_portfolio_lang') || 'vi';
+const LANG_STORAGE_KEY = 'hbn_portfolio_lang_v2';
+let currentLang = localStorage.getItem(LANG_STORAGE_KEY) || 'en';
 
 /* Toast Notification */
 const toast = document.getElementById('toast');
@@ -432,9 +433,12 @@ function showToast(msg) {
 
 /* Bilingual Switching */
 function applyLanguage(lang) {
-  currentLang = translations[lang] ? lang : 'vi';
-  localStorage.setItem('hbn_portfolio_lang', currentLang);
+  currentLang = translations[lang] ? lang : 'en';
+  localStorage.setItem(LANG_STORAGE_KEY, currentLang);
   document.documentElement.lang = currentLang;
+  document.title = currentLang === 'en'
+    ? 'Ho Bao Ngoc — Food Technology Portfolio | R&D, Packaging & AI'
+    : 'Hồ Bảo Ngọc — Portfolio Công nghệ Thực phẩm | R&D, Bao bì & AI';
 
   const dict = translations[currentLang];
   document.querySelectorAll('[data-i18n]').forEach((el) => {
